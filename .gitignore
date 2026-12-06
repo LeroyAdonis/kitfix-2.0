@@ -48,3 +48,6 @@ gcm-diagnose.log
 # Added by code-review-graph
 .code-review-graph/
 test-results/
+
+# graphify knowledge graph (local build artefact)
+graphify-out/
